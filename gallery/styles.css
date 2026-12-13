@@ -20,8 +20,11 @@
     width: 100%;
     overflow: hidden; /* Provides clean 50% hybrid crop boundary */
     background-color: #f0f0f0;
+	box-shadow: 0 4px 8px rgba(03, 28, 45, 0.92);
   }
 
+ /* img { box-shadow: 0 4px 20px rgba(0, 50, 15, 0.22);} */
+ 
   .grid-cell .main-img {
     width: 125%;
     height: 125%;
