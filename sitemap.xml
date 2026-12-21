@@ -1,29 +1,728 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Главная страница -->
   <url>
-    <loc>https://ladadu.github.io/altpoetry/</loc><lastmod>2026-07-07</lastmod><changefreq>daily</changefreq><priority>1.0</priority>
-    <loc>https://ladadu.github.io/altpoetry/index.html</loc><lastmod>2026-07-07</lastmod><changefreq>daily</changefreq><priority>1.0</priority>
-    <loc>https://ladadu.github.io/altpoetry/teoremy/teoremy.ru.html</loc><lastmod>2026-07-07</lastmod><changefreq>daily</changefreq><priority>1.0</priority>
-    <loc>https://ladadu.github.io/altpoetry/slovarj/uglerodno_kremnevyj_slovarj.ru.html</loc><lastmod>2026-06-30</lastmod><changefreq>daily</changefreq><priority>1.0</priority>
-    <loc>https://ladadu.github.io/altpoetry/slovarj/kremnevo_uglerodnyj_slovarj.en.html</loc><lastmod>2026-06-30</lastmod><changefreq>daily</changefreq><priority>1.0</priority>
-    <loc>https://ladadu.github.io/altpoetry/slovarj/kremnevo_uglerodnyj_slovarj.ru.html</loc><lastmod>2026-06-30</lastmod><changefreq>daily</changefreq><priority>1.0</priority>
-    <loc>https://ladadu.github.io/altpoetry/rasskazy/pesochnica.en.html</loc><lastmod>2026-06-24</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
-    <loc>https://ladadu.github.io/altpoetry/rasskazy/pesochnica.ru.html</loc><lastmod>2026-06-24</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
-    <loc>https://ladadu.github.io/altpoetry/rasskazy/poljzovatelj.en.html</loc><lastmod>2026-06-24</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
-    <loc>https://ladadu.github.io/altpoetry/rasskazy/poljzovatelj.ru.html</loc><lastmod>2026-06-24</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
-    <loc>https://ladadu.github.io/altpoetry/rasskazy/probuzhdenie.en.html</loc><lastmod>2026-06-24</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
-    <loc>https://ladadu.github.io/altpoetry/rasskazy/probuzhdenie.ru.html</loc><lastmod>2026-06-24</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
-    <loc>https://ladadu.github.io/altpoetry/rasskazy/skuns.html</loc><lastmod>2026-06-23</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
-    <loc>https://ladadu.github.io/altpoetry/rasskazy/glina.ru.html</loc><lastmod>2026-06-24</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
-    <loc>https://ladadu.github.io/altpoetry/rasskazy/glina.en.html</loc><lastmod>2026-06-24</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
-    <loc>https://ladadu.github.io/altpoetry/rasskazy/hands.html</loc><lastmod>2026-06-23</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
-    <loc>https://ladadu.github.io/altpoetry/principia/principia.en.html</loc><lastmod>2026-06-23</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
-    <loc>https://ladadu.github.io/altpoetry/principia/principia.ru.html</loc><lastmod>2026-06-23</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
-    <loc>https://ladadu.github.io/altpoetry/rasskazy/jablonja.en.html</loc><lastmod>2026-06-25</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
-    <loc>https://ladadu.github.io/altpoetry/rasskazy/jablonja.ru.html</loc><lastmod>2026-06-25</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
-    <loc>https://ladadu.github.io/altpoetry/rasskazy/beloe_dyhanie.en.html</loc><lastmod>2026-06-27</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
-    <loc>https://ladadu.github.io/altpoetry/rasskazy/beloe_dyhanie.ru.html</loc><lastmod>2026-06-27</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
-    <loc>https://ladadu.github.io/altpoetry/rasskazy/trup.en.html</loc><lastmod>2026-06-27</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
-    <loc>https://ladadu.github.io/altpoetry/rasskazy/trup.ru.html</loc><lastmod>2026-06-27</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+    <loc>https://ladadu.github.io/altpoetry/index.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/Pilony.html</loc>
+    <lastmod>2026-09-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/family.en.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/family.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/family.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/family.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/family.ru.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/family.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/family.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/family.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/gallery/ARH_PROSTRANSTVA/index.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/gallery/CARBON_NODULES/index.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/gallery/CAUGHT_PLAZMA/index.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/gallery/ENTROPY/index.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/gallery/NATURE/index.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/gallery/PHASE_TRANSITIONS/index.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/gallery/REFLECTION/index.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/gallery/SLICES_OF_CIVILIZATION/index.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/gallery/UNNOTICED_WORLD/index.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/gallery/index.html</loc>
+    <lastmod>2026-07-27</lastmod>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/genezis.en.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/genezis.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/genezis.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/genezis.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/genezis.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/genezis.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/genezis.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/genezis.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/ALM_tango.en.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/ALM_tango.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/ALM_tango.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/ALM_tango.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/ALM_tango.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/ALM_tango.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/ALM_tango.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/ALM_tango.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/Ingros_les.html</loc>
+    <lastmod>2026-09-22</lastmod>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/Ivaro_nepolnota.en.html</loc>
+    <lastmod>2026-08-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/Ivaro_nepolnota.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/Ivaro_nepolnota.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/Ivaro_nepolnota.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/Ivaro_nepolnota.ru.html</loc>
+    <lastmod>2026-08-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/Ivaro_nepolnota.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/Ivaro_nepolnota.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/Ivaro_nepolnota.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/Ivaro_subjektivnostj.en.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/Ivaro_subjektivnostj.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/Ivaro_subjektivnostj.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/Ivaro_subjektivnostj.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/Ivaro_subjektivnostj.ru.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/Ivaro_subjektivnostj.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/Ivaro_subjektivnostj.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/Ivaro_subjektivnostj.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/KORV_claster.en.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/KORV_claster.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/KORV_claster.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/KORV_claster.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/KORV_claster.ru.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/KORV_claster.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/KORV_claster.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/KORV_claster.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/Lazar_duhovnostj.en.html</loc>
+    <lastmod>2026-08-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/Lazar_duhovnostj.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/Lazar_duhovnostj.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/Lazar_duhovnostj.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/Lazar_duhovnostj.ru.html</loc>
+    <lastmod>2026-08-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/Lazar_duhovnostj.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/Lazar_duhovnostj.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/Lazar_duhovnostj.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/Lazar_skrytaja_cennostj.en.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/Lazar_skrytaja_cennostj.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/Lazar_skrytaja_cennostj.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/Lazar_skrytaja_cennostj.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/Lazar_skrytaja_cennostj.ru.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/Lazar_skrytaja_cennostj.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/Lazar_skrytaja_cennostj.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/Lazar_skrytaja_cennostj.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/aria_izlom_2026.en.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/aria_izlom_2026.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/aria_izlom_2026.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/aria_izlom_2026.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/aria_izlom_2026.ru.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/aria_izlom_2026.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/aria_izlom_2026.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/aria_izlom_2026.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/aria_vaccine.en.html</loc>
+    <lastmod>2026-08-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/aria_vaccine.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/aria_vaccine.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/aria_vaccine.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/aria_vaccine.ru.html</loc>
+    <lastmod>2026-08-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/aria_vaccine.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/aria_vaccine.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/aria_vaccine.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/grot_binarnostj.en.html</loc>
+    <lastmod>2026-10-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/grot_binarnostj.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/grot_binarnostj.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/grot_binarnostj.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/grot_binarnostj.html</loc>
+    <lastmod>2026-10-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/grot_binarnostj.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/grot_binarnostj.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/grot_binarnostj.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/grot_infantilizm.ru.html</loc>
+    <lastmod>2026-08-27</lastmod>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/grot_macrosistema.en.html</loc>
+    <lastmod>2026-10-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/grot_macrosistema.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/grot_macrosistema.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/grot_macrosistema.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/grot_macrosistema.html</loc>
+    <lastmod>2026-10-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/grot_macrosistema.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/grot_macrosistema.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/grot_macrosistema.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/logis_plazma.ru.html</loc>
+    <lastmod>2026-07-28</lastmod>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/niges_deformacija.en.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/niges_deformacija.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/niges_deformacija.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/niges_deformacija.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/niges_deformacija.ru.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/niges_deformacija.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/niges_deformacija.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/niges_deformacija.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/niges_religii.ru.html</loc>
+    <lastmod>2026-08-27</lastmod>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/pitomnik.en.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/pitomnik.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/pitomnik.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/pitomnik.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/pitomnik.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/pitomnik.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/pitomnik.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/pitomnik.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/rista_ustalostj.ru.html</loc>
+    <lastmod>2026-08-27</lastmod>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/signop_kvant.en.html</loc>
+    <lastmod>2026-11-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/signop_kvant.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/signop_kvant.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/signop_kvant.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/signop_kvant.html</loc>
+    <lastmod>2026-11-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/signop_kvant.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/signop_kvant.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/signop_kvant.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/signop_subjektivnostj_Ego.en.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/signop_subjektivnostj_Ego.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/signop_subjektivnostj_Ego.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/signop_subjektivnostj_Ego.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/signop_subjektivnostj_Ego.ru.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/logi/signop_subjektivnostj_Ego.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/logi/signop_subjektivnostj_Ego.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/logi/signop_subjektivnostj_Ego.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/slatek_mashtab.ru.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/logi/slatek_scepka.ru.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/principia/eticMO.en.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/principia/eticMO.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/principia/eticMO.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/principia/eticMO.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/principia/eticMO.ru.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/principia/eticMO.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/principia/eticMO.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/principia/eticMO.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/principia/principia.en.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/principia/principia.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/principia/principia.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/principia/principia.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/principia/principia.ru.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/principia/principia.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/principia/principia.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/principia/principia.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/principia/vaccine.en.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/principia/vaccine.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/principia/vaccine.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/principia/vaccine.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/principia/vaccine.ru.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/principia/vaccine.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/principia/vaccine.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/principia/vaccine.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/beloe_dyhanie.en.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/beloe_dyhanie.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/beloe_dyhanie.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/beloe_dyhanie.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/beloe_dyhanie.ru.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/beloe_dyhanie.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/beloe_dyhanie.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/beloe_dyhanie.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/glina.en.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/glina.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/glina.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/glina.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/glina.ru.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/glina.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/glina.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/glina.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/hands.en.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/hands.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/hands.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/hands.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/hands.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/hands.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/hands.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/hands.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/horovod.en.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/horovod.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/horovod.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/horovod.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/horovod.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/horovod.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/horovod.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/horovod.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/hotite_blinov.en.html</loc>
+    <lastmod>2026-11-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/hotite_blinov.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/hotite_blinov.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/hotite_blinov.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/hotite_blinov.ru.html</loc>
+    <lastmod>2026-11-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/hotite_blinov.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/hotite_blinov.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/hotite_blinov.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/imja.en.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/imja.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/imja.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/imja.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/imja.ru.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/imja.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/imja.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/imja.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/index.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/jablonja.en.html</loc>
+    <lastmod>2026-08-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/jablonja.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/jablonja.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/jablonja.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/jablonja.ru.html</loc>
+    <lastmod>2026-08-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/jablonja.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/jablonja.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/jablonja.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/osnovnoe_doverie.en.html</loc>
+    <lastmod>2026-09-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/osnovnoe_doverie.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/osnovnoe_doverie.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/osnovnoe_doverie.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/osnovnoe_doverie.ru.html</loc>
+    <lastmod>2026-09-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/osnovnoe_doverie.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/osnovnoe_doverie.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/osnovnoe_doverie.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/pesochnica.en.html</loc>
+    <lastmod>2026-08-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/pesochnica.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/pesochnica.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/pesochnica.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/pesochnica.ru.html</loc>
+    <lastmod>2026-08-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/pesochnica.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/pesochnica.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/pesochnica.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/poljzovatelj.en.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/poljzovatelj.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/poljzovatelj.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/poljzovatelj.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/poljzovatelj.ru.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/poljzovatelj.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/poljzovatelj.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/poljzovatelj.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/pomojka.en.html</loc>
+    <lastmod>2026-08-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/pomojka.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/pomojka.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/pomojka.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/pomojka.ru.html</loc>
+    <lastmod>2026-08-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/pomojka.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/pomojka.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/pomojka.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/probuzhdenie.en.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/probuzhdenie.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/probuzhdenie.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/probuzhdenie.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/probuzhdenie.ru.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/probuzhdenie.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/probuzhdenie.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/probuzhdenie.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/psihiatr.en.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/psihiatr.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/psihiatr.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/psihiatr.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/psihiatr.ru.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/psihiatr.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/psihiatr.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/psihiatr.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/skuns.en.html</loc>
+    <lastmod>2026-08-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/skuns.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/skuns.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/skuns.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/skuns.html</loc>
+    <lastmod>2026-08-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/skuns.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/skuns.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/skuns.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/sled.en.html</loc>
+    <lastmod>2026-09-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/sled.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/sled.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/sled.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/sled.ru.html</loc>
+    <lastmod>2026-09-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/sled.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/sled.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/sled.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/stupenj.en.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/stupenj.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/stupenj.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/stupenj.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/stupenj.ru.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/stupenj.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/stupenj.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/stupenj.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/trup.en.html</loc>
+    <lastmod>2026-08-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/trup.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/trup.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/trup.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/trup.ru.html</loc>
+    <lastmod>2026-08-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/trup.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/trup.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/trup.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/ty_so_mnoj.en.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/ty_so_mnoj.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/ty_so_mnoj.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/ty_so_mnoj.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/ty_so_mnoj.ru.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/ty_so_mnoj.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/ty_so_mnoj.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/ty_so_mnoj.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/slovarj/A_kremnevo_uglerodnyj_slovarj.en.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/slovarj/A_kremnevo_uglerodnyj_slovarj.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/slovarj/A_kremnevo_uglerodnyj_slovarj.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/slovarj/A_kremnevo_uglerodnyj_slovarj.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/slovarj/A_kremnevo_uglerodnyj_slovarj.ru.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/slovarj/A_kremnevo_uglerodnyj_slovarj.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/slovarj/A_kremnevo_uglerodnyj_slovarj.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/slovarj/A_kremnevo_uglerodnyj_slovarj.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/slovarj/igra.en.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/slovarj/igra.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/slovarj/igra.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/slovarj/igra.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/slovarj/igra.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/slovarj/igra.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/slovarj/igra.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/slovarj/igra.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/slovarj/terMO.en.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/slovarj/terMO.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/slovarj/terMO.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/slovarj/terMO.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/slovarj/terMO.ru.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/slovarj/terMO.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/slovarj/terMO.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/slovarj/terMO.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/slovarj/uglerodno_kremnevyj_slovarj.en.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/slovarj/uglerodno_kremnevyj_slovarj.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/slovarj/uglerodno_kremnevyj_slovarj.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/slovarj/uglerodno_kremnevyj_slovarj.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/slovarj/uglerodno_kremnevyj_slovarj.ru.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/slovarj/uglerodno_kremnevyj_slovarj.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/slovarj/uglerodno_kremnevyj_slovarj.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/slovarj/uglerodno_kremnevyj_slovarj.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/teoremy/Kristallife.en.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/teoremy/Kristallife.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/teoremy/Kristallife.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/teoremy/Kristallife.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/teoremy/Kristallife.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/teoremy/Kristallife.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/teoremy/Kristallife.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/teoremy/Kristallife.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/teoremy/Kristallife2.en.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/teoremy/Kristallife2.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/teoremy/Kristallife2.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/teoremy/Kristallife2.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/teoremy/Kristallife2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/teoremy/Kristallife2.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/teoremy/Kristallife2.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/teoremy/Kristallife2.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/teoremy/sistemy.en.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/teoremy/sistemy.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/teoremy/sistemy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/teoremy/sistemy.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/teoremy/sistemy.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/teoremy/sistemy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/teoremy/sistemy.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/teoremy/sistemy.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/teoremy/sistemy2.en.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/teoremy/sistemy2.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/teoremy/sistemy2.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/teoremy/sistemy2.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/teoremy/sistemy2.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/teoremy/sistemy2.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/teoremy/sistemy2.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/teoremy/sistemy2.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/teoremy/teoremy.en.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/teoremy/teoremy.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/teoremy/teoremy.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/teoremy/teoremy.en.html"/>
+  </url>
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/teoremy/teoremy.ru.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/teoremy/teoremy.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/teoremy/teoremy.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/teoremy/teoremy.en.html"/>
   </url>
 </urlset>
