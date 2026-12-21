@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://sitemaps.org"
+        xmlns:xhtml="http://w3.org">
+
+  <!-- Главная страница -->
+  <url>
+    <loc>https://github.io</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+
+  <!-- Английская версия рассказа -->
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/trup.en.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/trup.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/trup.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/trup.en.html"/>
+  </url>
+
+  <!-- Русская версия рассказа -->
+  <url>
+    <loc>https://ladadu.github.io/altpoetry/rasskazy/trup.ru.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ladadu.github.io/altpoetry/rasskazy/trup.ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ladadu.github.io/altpoetry/rasskazy/trup.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ladadu.github.io/altpoetry/rasskazy/trup.en.html"/>
+  </url>
+
+</urlset>

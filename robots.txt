@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ladadu.github.io/altpoetry/sitemap.xml
